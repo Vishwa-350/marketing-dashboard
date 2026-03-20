@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/marketing-dashboard/static/css/main.e6c13ad2.css",
+    "main.js": "/marketing-dashboard/static/js/main.6c499358.js",
+    "static/js/453.b8d66b04.chunk.js": "/marketing-dashboard/static/js/453.b8d66b04.chunk.js",
+    "index.html": "/marketing-dashboard/index.html",
+    "main.e6c13ad2.css.map": "/marketing-dashboard/static/css/main.e6c13ad2.css.map",
+    "main.6c499358.js.map": "/marketing-dashboard/static/js/main.6c499358.js.map",
+    "453.b8d66b04.chunk.js.map": "/marketing-dashboard/static/js/453.b8d66b04.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.6c499358.js"
+  ]
+}
